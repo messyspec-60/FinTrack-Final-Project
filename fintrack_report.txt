@@ -1,0 +1,25 @@
+FINTRACK REPORT
+
+CATEGORY SUMMARY
+Dining: -$82.10 | Budget: No budget set
+Entertainment: -$180.98 | Budget: No budget set
+Groceries: -$695.80 | Budget: No budget set
+Income: $8400.00 | Budget: No budget set
+Rent: -$3800.00 | Budget: $900.00 *** OVER BUDGET ***
+Shopping: $0.00 | Budget: No budget set
+Transport: -$180.00 | Budget: No budget set
+Utilities: -$259.55 | Budget: No budget set
+
+MONTHLY MATRIX
+Category               Jan       Feb       Mar       Apr       May       Jun       Jul       Aug       Sep       Oct       Nov       Dec
+----------------------------------------------------------------------------------------------------------------------------------------
+Dining              -18.75    -22.40    -19.10    -21.85      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+Entertainment       -24.00    -90.99    -15.99    -50.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+Groceries          -158.57   -171.38   -184.50   -181.35      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+Income             2100.00   2100.00   2100.00   2100.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+Rent               -950.00   -950.00   -950.00   -950.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+Shopping              0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+Transport           -45.00    -45.00    -45.00    -45.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+Utilities           -64.20    -58.10    -70.85    -66.40      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+Amounts are signed: expenses are negative; income/refunds are positive.
